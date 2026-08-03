@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robertinho Cabeleireiro | Especialistas em Beleza</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0A0A0A; color: #FFFFFF; }
+        h1, h2, h3, .display-font { font-family: 'Syncopate', sans-serif; text-transform: uppercase; }
+        .bottom-bar { transform: translateY(100%); transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
+        .bottom-bar.visible { transform: translateY(0); }
+    </style>
+</head>
+<body class="antialiased selection:bg-white selection:text-black">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-lg display-font font-bold tracking-widest">ROBERTINHO</div>
+            <a href="https://wa.me/551633724251" class="text-sm font-semibold tracking-widest uppercase hover:text-gray-400 transition-colors">Book Now</a>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-32 pb-16 px-6 max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-12 min-h-[85dvh]">
+        <div class="flex-1 text-center md:text-left">
+            <h1 class="text-5xl md:text-6xl lg:text-7xl leading-tight mb-8 font-bold tracking-tight">
+                HAIR<br><span class="text-gray-600">IS AN</span><br>ART.
+            </h1>
+            <p class="text-gray-400 text-lg font-light mb-10 max-w-md mx-auto md:mx-0">
+                Transformando o seu visual com atitude e excelência. Salão referência no Centro de São Carlos.
+            </p>
+            <a href="https://wa.me/551633724251" class="bg-white text-black px-12 py-5 font-bold tracking-widest uppercase text-sm hover:bg-gray-200 transition-colors inline-block display-font">
+                Agendar Visual
+            </a>
+        </div>
+        <div class="flex-1 w-full aspect-[4/5] relative bg-zinc-900 overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1522337660859-02fbefca4702?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Corte de Cabelo" class="w-full h-full object-cover mix-blend-luminosity opacity-80 hover:opacity-100 hover:mix-blend-normal transition-all duration-700">
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="py-24 bg-[#111] border-y border-white/10">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-3xl display-font mb-16 text-center">Nossa Expertise</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="p-8 bg-black border border-white/10 hover:border-white transition-colors group">
+                    <h3 class="text-xl display-font mb-4 text-gray-500 group-hover:text-white transition-colors">01. Corte</h3>
+                    <p class="text-gray-400 font-light text-sm">Design estruturado e caimento perfeito.</p>
+                </div>
+                <div class="p-8 bg-black border border-white/10 hover:border-white transition-colors group">
+                    <h3 class="text-xl display-font mb-4 text-gray-500 group-hover:text-white transition-colors">02. Cor</h3>
+                    <p class="text-gray-400 font-light text-sm">Mechas, balayage e colorimetria avançada.</p>
+                </div>
+                <div class="p-8 bg-black border border-white/10 hover:border-white transition-colors group">
+                    <h3 class="text-xl display-font mb-4 text-gray-500 group-hover:text-white transition-colors">03. Barber</h3>
+                    <p class="text-gray-400 font-light text-sm">Cortes masculinos e barboterapia clássica.</p>
+                </div>
+                <div class="p-8 bg-black border border-white/10 hover:border-white transition-colors group">
+                    <h3 class="text-xl display-font mb-4 text-gray-500 group-hover:text-white transition-colors">04. Spa</h3>
+                    <p class="text-gray-400 font-light text-sm">Terapia capilar e cuidados essenciais.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location -->
+    <section class="py-24 max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <h2 class="text-3xl display-font mb-8">Studio</h2>
+            <div class="space-y-8 font-light text-gray-400">
+                <div>
+                    <p class="text-white font-semibold mb-1 display-font text-sm">Endereço</p>
+                    <p>R. Padre Teixeira, 923 - Centro<br>São Carlos - SP, 13560-210</p>
+                </div>
+                <div>
+                    <p class="text-white font-semibold mb-1 display-font text-sm">Booking</p>
+                    <p>(16) 3372-4251</p>
+                </div>
+            </div>
+        </div>
+        <div class="h-[400px] border border-white/10">
+            <iframe src="https://maps.google.com/maps?q=R.%20Padre%20Teixeira,%20923%20-%20S%C3%A3o%20Carlos&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" class="grayscale invert"></iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 border-t border-white/10 text-center text-xs text-gray-600 font-light uppercase tracking-widest">
+        Prévia conceitual produzida por Antigravity. Não é um site oficial deste estabelecimento.
+    </footer>
+
+    <!-- Fixed Bottom Bar -->
+    <div id="contactBar" class="bottom-bar fixed bottom-0 left-0 w-full pt-16 pb-8 px-6 bg-gradient-to-t from-black via-black/90 to-transparent z-40 flex justify-center pointer-events-none">
+        <div class="pointer-events-auto bg-white text-black px-10 py-4 font-bold tracking-widest uppercase display-font shadow-[0_0_30px_rgba(255,255,255,0.2)] flex items-center gap-3 text-sm">
+            Agende já pelo WhatsApp: <a href="https://wa.me/551633724251" class="border-b-2 border-black hover:text-gray-600">(16) 3372-4251</a>
+        </div>
+    </div>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const bar = document.getElementById('contactBar');
+            if ((window.innerHeight + window.scrollY) >= document.body.offsetHeight - 200) {
+                bar.classList.add('visible');
+            } else {
+                bar.classList.remove('visible');
+            }
+        });
+    </script>
+</body>
+</html>
